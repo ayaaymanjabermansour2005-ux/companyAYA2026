@@ -104,91 +104,140 @@
         }
       }
 
-      /* ===== HERO SECTION ===== */
-      #hero {
-        background: linear-gradient(135deg, #fff 0%, #f0faf8 40%, #e8f7f4 100%);
-        min-height: 88vh;
-        display: flex;
-        align-items: center;
-        position: relative;
-        overflow: hidden;
-      }
-      #hero::before {
-        content: "";
-        position: absolute;
-        left: -80px;
-        bottom: 60px;
-        width: 220px;
-        height: 220px;
-        background: radial-gradient(circle, #f5c84244 60%, transparent 100%);
-        border-radius: 50%;
-      }
-      .hero-title {
-        font-size: clamp(2rem, 4vw, 3rem);
-        font-weight: 900;
-        line-height: 1.35;
-        color: var(--dark);
-        text-align: right;
-      }
-      .hero-subtitle {
-        font-size: 1.1rem;
-        color: #000000;
-        margin: 18px 0 30px;
-        line-height: 1.8;
-        text-align: right;
-      }
-      .btn-whatsapp {
-        background: var(--green-cta);
-        color: #000000;
-        font-size: 1.05rem;
-        font-weight: 700;
-        padding: 14px 36px;
-        border-radius: 10px;
-        display: inline-flex;
-        align-items: right;
-        gap: 10px;
-        text-decoration: none;
-        transition: 0.3s ease;
-        margin-bottom: 30px;
-      }
-      .btn-whatsapp:hover {
-        background: var(--green-hover);
-        transform: translateY(-2px);
-        color: #fff;
-      }
-      .hero-img-wrap {
-        position: relative;
-        display: flex;
-        justify-content: center;
-      }
-      .hero-circle {
-        width: 450px;
-        height: 450px;
-        border-radius: 50%;
-        background: linear-gradient(135deg, #c8ede8 30%, #9cddd5 100%);
-        display: flex;
-        align-items: flex-end;
-        justify-content: center;
-        overflow: hidden;
-        margin: 0 auto;
-      }
-      .hero-circle img {
-        width: 100%;
-        object-fit: cover;
-        object-position: top;
-      }
-      .blob-yellow {
-        position: absolute;
-        right: -40px;
-        top: 50%;
-        transform: translateY(-50%);
-        width: 90px;
-        height: 90px;
-        background: radial-gradient(circle, #e4c361cc 60%, transparent 100%);
-        border-radius: 50%;
-        filter: blur(90px);
-        z-index: -1;
-      }
+ /* ===== HERO SECTION ===== */
+#hero {
+  background: linear-gradient(135deg, #fff 0%, #f0faf8 40%, #e8f7f4 100%);
+  min-height: 88vh;
+  display: flex;
+  align-items: center;
+  position: relative;
+  overflow: hidden;
+  padding: 60px 0;
+}
+
+#hero::before {
+  content: "";
+  position: absolute;
+  left: -80px;
+  bottom: 60px;
+  width: 220px;
+  height: 220px;
+  background: radial-gradient(circle, #f5c84244 60%, transparent 100%);
+  border-radius: 50%;
+}
+
+/* ===== TEXT ===== */
+.hero-title {
+  font-size: clamp(2rem, 4vw, 3rem);
+  font-weight: 900;
+  line-height: 1.35;
+  color: var(--dark);
+  text-align: right;
+}
+
+.hero-subtitle {
+  font-size: 1.1rem;
+  color: #000000;
+  margin: 18px 0 30px;
+  line-height: 1.8;
+  text-align: right;
+}
+
+/* ===== BUTTON ===== */
+.btn-whatsapp {
+  background: var(--green-cta);
+  color: #000000;
+  font-size: 1.05rem;
+  font-weight: 700;
+  padding: 14px 36px;
+  border-radius: 12px;
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  text-decoration: none;
+  transition: all 0.3s ease;
+}
+
+.btn-whatsapp i {
+  font-size: 1.2rem;
+}
+
+.btn-whatsapp:hover {
+  background: var(--green-hover);
+  transform: translateY(-3px);
+  color: #fff;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.15);
+}
+
+/* ===== IMAGE ===== */
+.hero-img-wrap {
+  position: relative;
+  display: flex;
+  justify-content: center;
+}
+
+.hero-circle {
+  width: 420px;
+  height: 420px;
+  border-radius: 50%;
+  background: linear-gradient(135deg, #c8ede8 30%, #9cddd5 100%);
+  display: flex;
+  align-items: flex-end;
+  justify-content: center;
+  overflow: hidden;
+  margin: 0 auto;
+  box-shadow: 0 20px 50px rgba(0,0,0,0.08);
+}
+
+.hero-circle img {
+  width: 100%;
+  object-fit: cover;
+  object-position: top;
+}
+
+/* ===== DECORATION ===== */
+.blob-yellow {
+  position: absolute;
+  right: -40px;
+  top: 50%;
+  transform: translateY(-50%);
+  width: 120px;
+  height: 120px;
+  background: radial-gradient(circle, #e4c361cc 60%, transparent 100%);
+  border-radius: 50%;
+  filter: blur(80px);
+  z-index: -1;
+}
+
+/* ===== RESPONSIVE ===== */
+
+@media (max-width: 992px) {
+  .hero-title {
+    text-align: center;
+  }
+
+  .hero-subtitle {
+    text-align: center;
+  }
+
+  .btn-whatsapp {
+    display: flex;
+    justify-content: center;
+    margin: auto;
+  }
+
+  .hero-circle {
+    width: 320px;
+    height: 320px;
+  }
+}
+
+@media (max-width: 576px) {
+  .hero-circle {
+    width: 260px;
+    height: 260px;
+  }
+}
 
       /* ===== SECTIONS ===== */
       section {
@@ -487,20 +536,24 @@
         color: var(--text-muted);
         line-height: 1.7;
       }
-      .btn-more {
-        background: #fde98e;
-        color: var(--dark);
-        font-weight: 700;
-        border: none;
-        padding: 10px 32px;
-        border-radius: 8px;
-        margin-top: 20px;
-        transition: background 0.2s;
-        box-shadow: 0px 2px 20px 4px #fde98e;
-      }
-      .btn-more:hover {
-        background: #e0b630;
-      }
+.btn-more {
+  background: #fde98e;
+  color: var(--dark);
+  font-weight: 700;
+  font-size: 0.85rem;   /* تصغير الخط */
+  border: none;
+  padding: 13px 18px;    /* تصغير الحواف */
+  border-radius: 8px;
+  margin-top: 15px;
+  transition: all 0.25s ease;
+  box-shadow: 0px 2px 12px #fde98e;
+  cursor: pointer;
+}
+
+.btn-more:hover {
+  background: #e0b630;
+  transform: translateY(-2px);
+}
       .services-note {
         background: transparent;
         border: none;
@@ -516,15 +569,20 @@
         font-weight: 500;
         font-family: unset;
       }
-      .btn-note {
-        background: var(--yellow-soft);
-        color: var(--dark);
-        font-weight: 700;
-        padding: 10px 28px;
-        border-radius: 8px;
-        border: none;
-        box-shadow: 0px 2px 20px 4px #fde98e;
-      }
+.btn-note{
+  background: var(--yellow-soft);
+  color: var(--dark);
+  font-weight: 700;
+  font-size: 0.9rem;   /* تصغير الخط */
+  padding: 13px 18px;    /* تصغير الحواف */
+  border-radius: 8px;
+  border: none;
+  box-shadow: 0 2px 10px rgba(253,233,142,0.6);
+  cursor: default;
+}
+.btn-note:hover{
+  transform: translateY(-1px);
+}
 
             /* ===== SAMPLES ===== */
       #samples {
@@ -758,58 +816,66 @@
         position: relative;
       }
 
-            /* ===== HOW WE WORK ===== */
-      #how {
-        background: linear-gradient(160deg, #e8f7f4 0%, #fdf8ec 100%);
-        padding: 80px 0;
-      }
-      .how-subtitle {
-        font-size: 1rem;
-        color: var(--text-muted);
-        text-align: center;
-        margin-bottom: 10px;
-      }
-      .steps-title {
-        font-size: 1.3rem;
-        font-weight: 800;
-        margin-bottom: 24px;
-      }
-      .step-item {
-        display: flex;
-        align-items: center;
-        gap: 16px;
-        padding: 14px 0;
-        border-bottom: 0px solid #eee;
-        font-size: 1rem;
-        font-weight: 500;
-      }
-      .step-item:last-child {
-        border-bottom: none;
-      }
-      .step-num {
-        width: 36px;
-        height: 36px;
-        background: var(--green-cta);
-        color: #fff;
-        border-radius: 50%;
-        display: flex;
-        align-items: center;
-        justify-content: center;
-        font-weight: 800;
-        flex-shrink: 0;
-        font-size: 1rem;
-      }
-      .how-cta-text {
-        font-weight: 700;
-        font-size: 1.05rem;
-        margin-top: 30px;
-      }
-      .how-team-name {
-        color: var(--text-muted);
-        font-size: 0.95rem;
-        margin-top: 10px;
+/* ===== HOW WE WORK - RTL كامل ===== */
+#how {
+  background: linear-gradient(160deg, #e8f7f4 0%, #fdf8ec 100%);
+  padding: 80px 0;
+  direction: rtl; /* كل المحتوى بالعربية */
+  text-align: right;
+}
 
-      }
+.how-subtitle {
+  font-size: 1rem;
+  color: var(--text-muted);
+  margin-bottom: 10px;
+}
+
+.steps-title {
+  font-size: 1.3rem;
+  font-weight: 800;
+  margin-bottom: 20px;
+}
+
+.step-item {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  padding: 10px 0;
+  font-size: 1rem;
+  font-weight: 500;
+  justify-content: flex-start;
+  width: 100%;
+}
+
+.step-num {
+  width: 36px;
+  height: 36px;
+  background: var(--green-cta);
+  color: #fff;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: 800;
+  font-size: 1rem;
+  flex-shrink: 0;
+}
+
+.step-item:last-child {
+  border-bottom: none;
+}
+
+.how-cta-text {
+  font-weight: 700;
+  font-size: 1.05rem;
+  margin-top: 30px;
+}
+
+.how-team-name {
+  color: var(--text-muted);
+  font-size: 0.95rem;
+  margin-top: 10px;
+}
             /* ===== FOOTER ===== */
       footer {
         background: linear-gradient(135deg, #c8ede8 0%, #f5e8a0 100%);
